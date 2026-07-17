@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Préstamos - Biblioteca</title>
+    <link href="./wwwroot/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./wwwroot/css/bootstrap-icons.min.css">
+    <script src="./wwwroot/js/jquery-4.0.0.min.js"></script>
+    <script src="./wwwroot/js/prestamos.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="px-3 py-2 text-bg-primary border-bottom">
+        <div class="container">
+          <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
+            <a class="d-flex align-items-center my-2 my-lg-0 me-lg-auto text-white text-decoration-none">
+              <i class="bi bi-book fw-bold fs-5 pe-2"></i> Biblioteca
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="container-fluid">
+      <div class="row mt-5">
+        <aside class="col-8 col-sm-6 col-md-3 col-lg-3 col-xl-2 d-none d-lg-block show"
+        style="position: fixed; top: 0;bottom: 0;left: 0;border-right: 1px solid var(--bs-border-color-translucent); margin-top:70px; padding: 15px 0 0;z-index: 999; overflow-y: auto;">
+          <div class="px-3">
+            <nav>
+              <ul class="nav nav-pills flex-column mb-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="index.html">
+                  <i class="bi bi-house fw-bold fs-5 pe-2"></i> Inicio</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="libros.html">
+                  <i class="bi bi-book fw-bold fs-5 pe-2"></i> Libros</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="autores.html">
+                  <i class="bi bi-person-badge fw-bold fs-5 pe-2"></i> Autores</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="usuarios.html">
+                  <i class="bi bi-people fw-bold fs-5 pe-2"></i> Usuarios</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" href="prestamos.html">
+                  <i class="bi bi-arrow-left-right fw-bold fs-5 pe-2"></i> Préstamos</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </aside>
+
+        <main class="col-lg-9 col-xl-10 offset-lg-3 offset-xl-2">
+          <div id="prestamos" class="row"></div>
+          <div class="row">
+            <div class="col-12 col-lg-4">
+              <div class="d-flex justify-content-between p-5">
+                <button class="btn btn-outline-success" onclick="limpiar();">
+                  <i class="bi bi-arrow-counterclockwise fw-bold fs-5 pe-2"></i> Limpiar
+                </button>
+                <button class="btn btn-outline-primary" onclick="getPrestamos();">
+                  <i class="bi bi-arrow-left-right fw-bold fs-5 pe-2"></i> Ver préstamos
+                </button>
+              </div>
+            </div>
+
+            <div class="row g-3 mt-5">
+              <div class="col-3">
+                <input class="form-control" type="number" id="usuario_id" placeholder="ID de usuario">
+              </div>
+              <div class="col-3">
+                <input class="form-control" type="number" id="libro_id" placeholder="ID de libro">
+              </div>
+              <div class="col-3">
+                <input class="form-control" type="date" id="fecha_prestamo" placeholder="Fecha (opcional)">
+              </div>
+              <div class="col-3">
+                <button class="btn btn-sm btn-outline-primary" onclick="agregarPrestamo();">
+                  <i class="bi bi-save fw-bold fs-5 pe-2"></i> Guardar
+                </button>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="./wwwroot/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
